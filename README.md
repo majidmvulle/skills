@@ -11,3 +11,7 @@ Agent skills I use across projects.
 Copy the skill's folder into your project's `.agents/skills/`.
 
 A project's own rules take precedence over a skill.
+
+## License
+
+[MIT](LICENSE)
